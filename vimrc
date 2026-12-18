@@ -3,6 +3,9 @@ set encoding=utf-8
 " Leader
 let mapleader = " "
 
+" Check for async support (required for ALE)
+let g:has_async = has('nvim') || v:version >= 800
+
 set backspace=2   " Backspace deletes like most programs in insert mode
 set nobackup
 set nowritebackup

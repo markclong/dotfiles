@@ -27,4 +27,4 @@ MSG
 fi
 
 unset _old_path
-. "$HOME/.cargo/env"
+[[ -f "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
